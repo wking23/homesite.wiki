@@ -1,0 +1,1 @@
+First things first, have the root page appear presentable with basic contact info
